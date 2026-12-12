@@ -1,7 +1,18 @@
+# Кэш Python
 __pycache__/
 *.pyc
+
+# Данные приложения (runtime/tasks.json — состояние, а не история кода)
 runtime/
+
+# Отчёты проверок
 reports/
+
+# Секреты и приватные файлы
 .env
 .env.*
 !.env.example
+
+# Личные заметки и резервные копии
+local-notes/
+private-backups/
